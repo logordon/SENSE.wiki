@@ -9,8 +9,8 @@ Project SENSE was awarded 2nd place at Northeastern's Fall 2018 capstone competi
 # Team
 
 ***
-Gordon Lo: CAD design, electronics, hardware, software
-Dixon Jin: RPI Camera text-to-speech software
-Arjun Vinod: Hardware integrations expert
+* Gordon Lo: CAD design, electronics, hardware, software
+* Dixon Jin: RPI Camera text-to-speech software
+* Arjun Vinod: Hardware integrations expert
 
 
