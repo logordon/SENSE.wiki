@@ -6,11 +6,12 @@ The front facing mount for the 3 ultrasonic sensors are designed to fit on any g
 
 ![SENSE Glasses Sensor Mount](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06602.JPG)
 
-**4 Components Required**:
+**5 Components Required**:
 1. [Left sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20L.stl)
 2. [Center sensor & RPI camera mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Center%20R%20Mount.stl)
 3. [Right sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20R.stl)
 4. [2 x connector rods](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Connecting%20Rod.stl)
+5. [1 x SENSE Tag](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/SENSE%20Tag.stl)
 
 **Screws and Hardware**:
 * 9 x **M2*5mm pan head self tapping screws**: securing the frame to the glasses and the sensors to the mounts
