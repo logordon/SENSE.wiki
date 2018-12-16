@@ -1,6 +1,6 @@
 # SENSE: A Modern Blind Navigational System
 ***
-Insert image here
+![hello](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06560.JPG)
 
 # Background
 ***
