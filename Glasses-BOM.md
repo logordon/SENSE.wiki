@@ -10,7 +10,7 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * 1 x XT30 connector (male & female) 
 * 9 x M2*5mm pan head self tapping screws
 * 4 x M2*6mm pan head self tapping screws
-* 3 x M1.4*4 pan head self tapping screws
+* 3 x M1.4*4mm pan head self tapping screws
 
 **Extra but not needed**
 * Neoprene foam (for added comfort)
