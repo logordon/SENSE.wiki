@@ -39,9 +39,9 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 6. [RPI Zero W accessories frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Accessories%20Mount%20Base.stl)
 7. [Push-button frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Push%20Button%20Mount.stl)
 8. [Power plug frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Power%20Lead.stl)
-9. [1 x SENSE Tag](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/SENSE%20Tag.stl)
+9. [SENSE Tag](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/SENSE%20Tag.stl)
 
 ## Totals
 * **Total cost of hardware**: $126.7 ~ $130 (not including headphones)
-* **Total of 9 parts**: printed from my personal 3D printer
+* **Total of 10 parts**: printed from my personal 3D printer
 * **Glasses**: was taken from a Starry Internet promotional booth (_any generic promotional booth glasses will do_)
