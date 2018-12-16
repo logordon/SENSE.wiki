@@ -1,1 +1,2 @@
-schematics
+# Wiring Schematic (Glasses)
+The [LV-MaxSonar EZ data sheet](https://www.maxbotix.com/documents/LV-MaxSonar-EZ_Datasheet.pdf) should supplement the _SENSE_ glasses wiring schematic. In order for there to be a clear understanding on how the ultrasonic sensor works, **the data sheet should be thoroughly read**.
