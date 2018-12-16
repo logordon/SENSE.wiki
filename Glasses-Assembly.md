@@ -5,6 +5,7 @@ Assembly of the _SENSE_ glasses is straightforward as all the parts are designed
 The front facing mount for the ultrasonic sensors are designed to fit on any generic pair of sunglasses (_I used free ones I snagged of a promotional booth_). The 5 pieces fit together 1 way and the whole system slides onto the top of sunglasses (_as shown below_). 
 
 ![SENSE Glasses Sensor Mount](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06602.JPG)
+
 **4 Components Required**:
 1. [Left sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20L.stl)
 2. [Center sensor & RPI camera mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Center%20R%20Mount.stl)
@@ -25,7 +26,10 @@ The front facing mount for the ultrasonic sensors are designed to fit on any gen
 ![Sensor Back View](https://github.com/logordon/SENSE/blob/master/Project%20Images/sensor_view_back.JPG)
 
 # Raspberry Pi Mount
+The RPI camera mount sits next to the side of the center ultrasonic sensor. It can be mounted by 4 screws. Be sure to **plug in the ribbon cable before securing it to the mount**.
+
 ![SENSE Glasses RPI Mount](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06603.JPG)
+
 **3 Components Required**:
 1. [RPI Zero W frame base](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/RPi%20Zero%20W%20Backing.stl)
 2. [RPI Zero W accessories frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Accessories%20Mount%20Base.stl)
