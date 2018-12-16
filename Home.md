@@ -11,8 +11,8 @@ _Project SENSE_ was awarded 2nd place at Northeastern's Fall 2018 capstone compe
 
 # Scope
 **Glasses**
-1. Overview 
-2. BOM
-3. Assembly
-3. Schematics
+1. Overview: how the _SENSE_ glasses works?
+2. BOM: all the parts and tools used in this project
+3. Assembly: how to build the _SENSE_ glasses
+3. Schematics: how to wire the _SENSE_ glasses
 
