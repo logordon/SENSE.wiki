@@ -1,4 +1,5 @@
 # Bill of Materials (Glasses)
+![SENSE Glasses](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06543.JPG)
 The parts list for the _SENSE_ glasses will be split into a few sections: **tools** (_prototyping hardware_), **hardware** (_parts that can be bought_) and **prints** (_parts that must be 3D printed_). This BOM will give you exact numbers of each part and the tools required to complete the _SENSE_ glasses.
 
 ## Tools
