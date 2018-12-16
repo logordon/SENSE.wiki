@@ -2,6 +2,7 @@
 Assembly of the _SENSE_ glasses is straightforward as all the parts are designed to be modular and fit together 1 way. Individual parts can be re-printed and replaced if they are damaged during assembly. Instructions on how to assemble the sensor mounts and RPI frame is stated below.
 
 # Sensor Mount
+The front facing mount for the ultrasonic sensors are designed to be 
 ![SENSE Glasses Sensor Mount](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06602.JPG)
 **4 Components Required**:
 1. [Left sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20L.stl)
