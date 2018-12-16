@@ -7,6 +7,7 @@ The [LV-MaxSonar EZ data sheet](https://www.maxbotix.com/documents/LV-MaxSonar-E
 * Pin Out Description
 * General Power-Up Instruction: Calibration cycle
 * Using Multiple Sensors in a single system: **AN Output Simultaneous Operation**
+
 ![Simultaneous Operation](https://github.com/logordon/SENSE/blob/master/Project%20Images/datasheet_simop.JPG)
 
 # Wiring Schematic
