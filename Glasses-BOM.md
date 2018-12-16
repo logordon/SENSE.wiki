@@ -21,6 +21,7 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * 3 x MB1030 Maxbotix LV-MaxSonar EZ3
 * 1 x Raspberry Pi Camera
 * 1 x [Momentary reset push-button](https://www.digikey.com/product-detail/en/cw-industries/GPB081A09R/SW642-ND/2235514)
+* 1 x Glasses frame (_just go take one from a promotional booth_)
 
 **Because RPI Pi Zero W bluetooth does not pair with bluetooth headphones**
 * 1 x Treks Bone Conduction Headset (_wired for now until I find a workaround for RPI un-pairable bluetooth, **ideally I want bluetooth**_)
@@ -28,3 +29,17 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * 1 x usb audio adapter (3.5mm jack)
 
 ## Prints
+1. Left sensor mount
+2. Center sensor & RPI camera mount
+3. Right sensor mount
+4. 2 x connector rods
+5. RPI Zero W frame base
+6. RPI Zero W accessories frame
+7. Push-button frame
+8. Power plug frame
+
+***
+## Totals
+* **Total cost of hardware**: $126.7 ~ $130 (not including headphones)
+* **Total of 9 parts**: printed from my personal 3D printer
+* **Glasses**: was taken from a Starry Internet promotional booth (_any generic promotional booth glasses will do_)
