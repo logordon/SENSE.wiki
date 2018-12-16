@@ -1,9 +1,10 @@
 # Bill of Materials (Glasses)
-The parts list for the _SENSE_ glasses will be split into a few sections: **tools** (_prototyping hardware_), **hardware** (_parts that can be bought_) and **prints** (_parts that must be 3D printed_). This BOM will give you exact numbers of each part to complete the _SENSE_ glasses.
+The parts list for the _SENSE_ glasses will be split into a few sections: **tools** (_prototyping hardware_), **hardware** (_parts that can be bought_) and **prints** (_parts that must be 3D printed_). This BOM will give you exact numbers of each part and the tools required to complete the _SENSE_ glasses.
 
 ## Tools
 * 1 x 2.54mm Dupont male & female pin connector kit
 * 1 x Dupont pin terminal crimper
+* 1 x Soldering iron, flux and solder
 * 4 x M2*3mm brass knurl thread insert nuts (female thread)
 * 4 x M2*12mm hex socket head cap screws
 * 1 x XT30 connector (male & female) 
