@@ -30,14 +30,14 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * 1 x usb audio adapter (3.5mm jack)
 
 ## Prints
-1. Left sensor mount
+1. [Left sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20L.stl)
 2. Center sensor & RPI camera mount
-3. Right sensor mount
-4. 2 x connector rods
-5. RPI Zero W frame base
-6. RPI Zero W accessories frame
-7. Push-button frame
-8. Power plug frame
+3. [Right sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20R.stl)
+4. [2 x connector rods](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Connecting%20Rod.stl)
+5. [RPI Zero W frame base](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/RPi%20Zero%20W%20Backing.stl)
+6. [RPI Zero W accessories frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Accessories%20Mount%20Base.stl)
+7. [Push-button frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Push%20Button%20Mount.stl)
+8. [Power plug frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Power%20Lead.stl)
 
 ***
 ## Totals
