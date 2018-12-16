@@ -31,7 +31,7 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 
 ## Prints
 1. [Left sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20L.stl)
-2. Center sensor & RPI camera mount
+2. [Center sensor & RPI camera mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Center%20R%20Mount.stl)
 3. [Right sensor mount](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Side%20Mount%20R.stl)
 4. [2 x connector rods](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Connecting%20Rod.stl)
 5. [RPI Zero W frame base](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/RPi%20Zero%20W%20Backing.stl)
