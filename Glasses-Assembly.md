@@ -12,8 +12,8 @@ The front facing mount for the ultrasonic sensors are designed to fit on any gen
 4. [2 x connector rods](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Connecting%20Rod.stl)
 
 **Screws and Hardware**
-* 9 x M2*5mm pan head self tapping screws: securing the frame to the glasses and the sensors to the mounts
-* 4 x M2*6mm pan head self tapping screws: securing the RPI cam to the frame
+* 9 x **M2*5mm pan head self tapping screws**: securing the frame to the glasses and the sensors to the mounts
+* 4 x **M2*6mm pan head self tapping screws**: securing the RPI cam to the frame
 
 ### Front View
 ![Sensor Front View](https://github.com/logordon/SENSE/blob/master/Project%20Images/sensor_view_front.JPG)
