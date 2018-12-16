@@ -5,4 +5,4 @@ The [LV-MaxSonar EZ data sheet](https://www.maxbotix.com/documents/LV-MaxSonar-E
 * General Power-Up Instruction: Calibration cycle
 * Using Multiple Sensors in a single system: **AN Output Simultaneous Operation**
 
-[Wiring Schematic](https://github.com/logordon/SENSE/blob/master/Project%20Images/Wiring%20Schematic.JPG)
+![Wiring Schematic](https://github.com/logordon/SENSE/blob/master/Project%20Images/Wiring%20Schematic.JPG)
