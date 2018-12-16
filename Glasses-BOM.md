@@ -21,7 +21,7 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * [1 x Adafruit ADS1115 16-Bit 4 Channel (ADC)](https://www.adafruit.com/product/1085)
 * [3 x MB1030 Maxbotix LV-MaxSonar EZ3](https://www.maxbotix.com/Ultrasonic_Sensors/MB1030.htm)
 * [1 x Raspberry Pi Camera](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS)
-* 1 x [Momentary reset push-button](https://www.digikey.com/product-detail/en/cw-industries/GPB081A09R/SW642-ND/2235514)
+* [1 x Momentary reset push-button](https://www.digikey.com/product-detail/en/cw-industries/GPB081A09R/SW642-ND/2235514)
 * 1 x Glasses frame (_just go take one from a promotional booth_)
 
 **Because RPI Pi Zero W bluetooth does not pair with bluetooth headphones**
