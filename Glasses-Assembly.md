@@ -26,7 +26,7 @@ The front facing mount for the ultrasonic sensors are designed to fit on any gen
 ![Sensor Back View](https://github.com/logordon/SENSE/blob/master/Project%20Images/sensor_view_back.JPG)
 
 # Raspberry Pi Mount
-The RPI camera mount sits next to the side of the center ultrasonic sensor. It can be mounted by 4 screws. Be sure to **plug in the ribbon cable before securing it to the mount**.
+
 
 ![SENSE Glasses RPI Mount](https://github.com/logordon/SENSE/blob/master/Project%20Images/DSC06603.JPG)
 
