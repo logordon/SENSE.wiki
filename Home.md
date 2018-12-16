@@ -9,4 +9,10 @@ _Project SENSE_ was awarded 2nd place at Northeastern's Fall 2018 capstone compe
 * Dixon Jin: RPI Camera text-to-speech software
 * [Arjun Vinod](https://github.com/arjun7965): Hardware and software integrations expert
 
+# Scope
+**Glasses**
+1. Overview 
+2. BOM
+3. Assembly
+3. Schematics
 
