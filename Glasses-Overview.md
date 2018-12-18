@@ -42,3 +42,8 @@ The design of the software allows for sector object detection. Audio alerts will
 * Does not block the user's hearing and does not hinder the user's instincts
 * Acts as background alerts
 * Can be used by user with damaged eardrums/hearing, as long as the user's cochlea is healthy the bone conduction headset can be used
+
+4. **Text-to-Speech**
+* Additional functionality to allow blind users to read text, such as a menu
+* Single push button to activate RPI Camera image capturing
+* Google Tesseract to convert text-to-speech
