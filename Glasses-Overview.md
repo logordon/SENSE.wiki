@@ -21,6 +21,7 @@
 * 1080p30 video resolution
 * 3280 x 2464 px photo resolution
 * Small form factor
+* Compatible with RPI Zero W
 
 # Functionality (how it works)
 ![SENSE Glasses functional diagram](https://github.com/logordon/SENSE/blob/master/Project%20Images/sense_functionality.JPG)
