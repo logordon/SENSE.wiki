@@ -10,7 +10,7 @@ _Project SENSE_ was awarded 2nd place at Northeastern's Fall 2018 capstone compe
 * [Arjun Vinod](https://github.com/arjun7965): Hardware and software integrations expert
 
 # Scope
-**Glasses**
+##Glasses
 1. **Overview**: how the _SENSE_ glasses works?
 2. **BOM (Bill of Materials)**: all the parts and tools used in this project
 3. **Assembly**: how to build the _SENSE_ glasses
