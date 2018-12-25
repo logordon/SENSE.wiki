@@ -4,16 +4,9 @@
 The parts list for the _SENSE_ glasses will be split into a few sections: **tools** (_prototyping hardware_), **hardware** (_parts that can be bought_) and **prints** (_parts that must be 3D printed_). This BOM will give you exact numbers of each part and the tools required to complete the _SENSE_ glasses.
 
 ## Tools
-* 1 x 2.54mm Dupont male & female pin connector kit
-* 1 x Dupont pin terminal crimper
-* 1 x Soldering iron, flux and solder
-* 4 x M2*3mm brass knurl thread insert nuts (female thread)
-* 4 x M2*12mm hex socket head cap screws
-* 1 x XT30 connector (male & female) 
-* 9 x M2*5mm pan head self tapping screws
-* 4 x M2*6mm pan head self tapping screws
-* 3 x M1.4*4mm pan head self tapping screws
-* 1 x Screwdriver
+* Dupont pin terminal crimper
+* Soldering iron, flux and solder
+* Screwdriver
 
 **Extra but not needed**
 * Neoprene foam (for added comfort)
@@ -26,6 +19,13 @@ The parts list for the _SENSE_ glasses will be split into a few sections: **tool
 * 1 x [Raspberry Pi Camera](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS)
 * 1 x [Momentary reset push-button](https://www.digikey.com/product-detail/en/cw-industries/GPB081A09R/SW642-ND/2235514)
 * 1 x Glasses frame (_just go take one from a promotional booth_)
+* 4 x M2*3mm brass knurl thread insert nuts (female thread)
+* 4 x M2*12mm hex socket head cap screws
+* 1 x XT30 connector (male & female) 
+* 9 x M2*5mm pan head self tapping screws
+* 4 x M2*6mm pan head self tapping screws
+* 3 x M1.4*4mm pan head self tapping screws
+* 1 x 2.54mm Dupont male & female pin connector kit
 
 **Because RPI Pi Zero W bluetooth does not pair with bluetooth headphones**
 * 1 x Treks Bone Conduction Headset (_wired for now until I find a workaround for RPI un-pairable bluetooth, **ideally I want bluetooth**_)
