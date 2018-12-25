@@ -1,4 +1,4 @@
-# OVERVIEW: SENSE Glasses
+# Overview: SENSE Glasses
 ![SENSE Glasses general diagram](https://github.com/logordon/SENSE/blob/master/Project%20Images/sense_schematic.JPG)
 
 # Electronics (why these components?)
