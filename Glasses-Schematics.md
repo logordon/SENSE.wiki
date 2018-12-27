@@ -1,4 +1,4 @@
-# Electronics Assembly (Glasses)
+# Electronic Schematics and Assembly (Glasses)
 **This step will require soldering and crimping Dupont connectors**.
 
 # Data Sheet Notes
