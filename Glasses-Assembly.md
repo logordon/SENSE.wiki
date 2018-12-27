@@ -13,7 +13,7 @@ The front facing mount for the 3 ultrasonic sensors are designed to fit on any g
 4. [2 x connector rods](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Connecting%20Rod.stl)
 5. [1 x SENSE Tag](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/SENSE%20Tag.stl)
 
-**Hardware**
+**Hardware**:
 * 3 x MB1030 Maxbotix LV-MaxSonar EZ3
 * 1 x Raspberry Pi Camera
 
@@ -39,6 +39,11 @@ The RPI mount is designed to hold the RPI Zero W and its necessary components on
 1. [RPI Zero W frame base](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/RPi%20Zero%20W%20Backing.stl)
 2. [RPI Zero W accessories frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Accessories%20Mount%20Base.stl)
 3. [Push-button frame](https://github.com/logordon/SENSE/blob/master/CAD%20Files/Glasses/Push%20Button%20Mount.stl)
+
+**Hardware**:
+* RPI Zero W
+* ADS1115 16-Bit ADC - 4 Channel
+* Momentary push-button
 
 **Screws and Hardware**:
 * 4 x **M2*3mm brass knurl thread insert nuts (female thread)**: fit onto the backside of the base frame
